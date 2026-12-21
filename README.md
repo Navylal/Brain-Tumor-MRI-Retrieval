@@ -1,8 +1,8 @@
-# Brain Tumor MRI Retrieval
+# 🧠 Brain Tumor MRI Retrieval
 
 **Deep Learning Embeddings and Relevance Feedback for Similar Brain Tumor MRI Case Retrieval**
 
-## Table of Contents
+## 📋 Table of Contents
 - [Overview](#overview)
 - [Dataset](#dataset)
 - [Methods](#methods)
@@ -15,7 +15,7 @@
 - [References](#references)
 - [Author](#author)
 
-## Overview
+## 🎯 Overview
 
 This project builds an image retrieval system for brain tumor MRI. Given a query MRI slice, the system returns a ranked list of similar slices from a collection. This is a retrieval task, not a classification task: the output is a ranking, and a result counts as relevant when it has the same tumor class as the query (glioma, meningioma, or pituitary).
 
@@ -31,7 +31,7 @@ Each is evaluated under three preprocessing/augmentation scenarios using Precisi
 
 **Academic context.** Final Project, Image Retrieval (Temu Kembali Citra), Informatics, Universitas Muhammadiyah Malang. Lecturer: Dr. Ir. Agus Eko Minarno.
 
-## Dataset
+## 📊 Dataset
 
 **Brain Tumor Dataset (Cheng)**: [figshare, doi:10.6084/m9.figshare.1512427.v5](https://doi.org/10.6084/m9.figshare.1512427.v5)
 
