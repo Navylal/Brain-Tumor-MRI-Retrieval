@@ -1,6 +1,4 @@
-# Demo Pencarian Kasus MRI Tumor Otak Serupa
-
-Aplikasi Streamlit untuk Final Project Temu Kembali Citra (Informatika UMM).
+# Brain-Tumor-MRI-Retrieval
 
 ## Menyiapkan aset
     python prepare_demo_assets.py --hasil "<folder hasil>" [--m1c <m1c_sc1.npy>]
