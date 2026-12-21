@@ -10,7 +10,6 @@
 - [Results](#results)
 - [Limitations](#limitations)
 - [Streamlit Demo](#streamlit-demo)
-- [Installation and Usage](#installation-and-usage)
 - [Project Structure](#project-structure)
 - [Technologies](#technologies)
 - [References](#references)
