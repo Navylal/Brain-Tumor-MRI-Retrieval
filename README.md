@@ -114,29 +114,6 @@ The app searches a collection made of the test-patient images of split 0 (about 
 - Compare with the frozen BiomedCLIP baseline (when its embeddings are included)
 - Browse the experiment results table
 
-## Installation and Usage
-
-```bash
-git clone <REPO_URL>
-cd <REPO_NAME>
-pip install -r requirements.txt
-streamlit run app.py
-```
-
-To rebuild the demo assets from experiment outputs:
-
-```bash
-python prepare_demo_assets.py --hasil "<results folder>" [--m1c <m1c_sc1.npy>]
-```
-
-Run the tests:
-
-```bash
-pip install pytest
-pytest tests
-```
-
-
 ## Technologies
 
 Python, PyTorch, torchvision, Hugging Face Transformers (DINOv2), OpenCLIP (BiomedCLIP), scikit-learn, OpenCV, NumPy, pandas, Matplotlib, Streamlit.
