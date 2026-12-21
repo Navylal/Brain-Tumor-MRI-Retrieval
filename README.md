@@ -93,15 +93,15 @@ Model 3 must be compared with Model 2 on the same residual collection. The full-
 
 Mean mAP per model and scenario:
 
-![Mean mAP per model and scenario](docs/figures/Gambar_mAP_per_model.png)
+![Mean mAP per model and scenario](Docs/figures/Gambar_mAP_per_model.png)
 
 Model 2 training curves (training triplet loss and validation mAP):
 
-![Model 2 training curves](docs/figures/Gambar_kurva_pelatihan_model2.png)
+![Model 2 training curves](Docs/figures/Gambar_kurva_pelatihan_model2.png)
 
 Example retrieval results, scenario 1 (green border = same class as the query):
 
-![Example retrieval results](docs/figures/Gambar_contoh_retrieval_sc1.png)
+![Example retrieval results](Docs/figures/Gambar_contoh_retrieval_sc1.png)
 
 ### Key findings
 
